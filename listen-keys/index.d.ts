@@ -1,4 +1,4 @@
-import { MapStore, MapStoreKeys, StoreValue } from '../map/index.js'
+import { BaseMapStore, MapStoreKeys, StoreValue } from '../map/index.js'
 
 /**
  * Listen for specific keys of the store.
@@ -15,7 +15,7 @@ import { MapStore, MapStoreKeys, StoreValue } from '../map/index.js'
  * @param keys The keys to listen.
  * @param listener Standard listener.
  */
-export function listenKeys<SomeStore extends MapStore>(
+export function listenKeys<SomeStore extends BaseMapStore>(
   store: SomeStore,
   keys: MapStoreKeys<SomeStore>[],
   listener: (
